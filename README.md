@@ -10,11 +10,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=FlowerPot30&label=Profile%20views&color=6a994e&style=flat-square" alt="profile views"/>
-  <a href="https://github.com/FlowerPot30?tab=followers"><img src="https://img.shields.io/github/followers/FlowerPot30?label=Followers&style=flat-square&color=386641&logo=github" alt="followers"/></a>
-</p>
-
-<p align="center">
   <a href="https://instagram.com/thanaphut.tt"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:thanaphut.aksorn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
