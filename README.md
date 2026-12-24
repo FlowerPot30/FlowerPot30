@@ -50,17 +50,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=FlowerPot30&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=false&show_icons=true"/>
-    <img height="170" src="https://github-readme-stats.shion.dev/api?username=FlowerPot30&theme=gruvbox_light&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub stats"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=FlowerPot30&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=false&layout=compact"/>
-    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=FlowerPot30&theme=gruvbox_light&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top languages"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=FlowerPot30&theme=gruvbox&hide_border=true"/>
     <img src="https://streak-stats.demolab.com/?user=FlowerPot30&theme=gruvbox_light&hide_border=true" alt="GitHub streak"/>
   </picture>
